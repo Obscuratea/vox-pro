@@ -1,5 +1,9 @@
 # Vox Pro
 
+> **Vox Pro has moved into [Vox](https://github.com/Obscuratea/vox-obscurus).** Both are now built from the same
+> code and released together: get new versions of Vox Pro from the
+> [Vox releases](https://github.com/Obscuratea/vox-obscurus/releases). This repository will be archived.
+
 [![Tests](https://github.com/Obscuratea/vox-pro/actions/workflows/tests.yml/badge.svg)](https://github.com/Obscuratea/vox-pro/actions/workflows/tests.yml)
 
 Audio mixer and router for Linux (PipeWire) with a plugin rack. Rust + Qt Quick. Not affiliated with
